@@ -1,0 +1,10 @@
+logging:
+  level:
+    com.yourname.paymonitor: DEBUG
+    org.flywaydb: INFO
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
