@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.gabrielhalim.paymonitor.detection.JpaPaymentWindowReaderTest
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 49.38 s -- in com.gabrielhalim.paymonitor.detection.JpaPaymentWindowReaderTest

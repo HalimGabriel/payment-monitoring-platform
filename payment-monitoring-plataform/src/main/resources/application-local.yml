@@ -1,10 +1,12 @@
 logging:
   level:
-    com.yourname.paymonitor: DEBUG
+    com.gabrielhalim.paymonitor: DEBUG
     org.flywaydb: INFO
+  pattern:
+    level: "%5p [%X{requestId:-}]"
 
 management:
   endpoints:
     web:
       exposure:
-        include: health,info,metrics
+        include: health,info,metrics,prometheus

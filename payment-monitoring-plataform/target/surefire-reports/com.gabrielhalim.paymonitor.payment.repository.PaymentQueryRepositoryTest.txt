@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.gabrielhalim.paymonitor.payment.repository.PaymentQueryRepositoryTest
+-------------------------------------------------------------------------------
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.554 s -- in com.gabrielhalim.paymonitor.payment.repository.PaymentQueryRepositoryTest
