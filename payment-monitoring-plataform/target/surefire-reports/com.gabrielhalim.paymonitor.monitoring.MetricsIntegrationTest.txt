@@ -1,4 +1,0 @@
--------------------------------------------------------------------------------
-Test set: com.gabrielhalim.paymonitor.monitoring.MetricsIntegrationTest
--------------------------------------------------------------------------------
-Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 22.83 s -- in com.gabrielhalim.paymonitor.monitoring.MetricsIntegrationTest
